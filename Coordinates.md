@@ -3,7 +3,7 @@ None of this is confirmed, it's based on my observations which could be wrong:
 ### Drone Coordinates:
 coordinates from the fcu and fcu_utm tf frames:
 
-| test | test |
+| direction | coordinate |
 | --- | --- |
 | forward | +x |
 | left | +y |
@@ -12,6 +12,7 @@ coordinates from the fcu and fcu_utm tf frames:
 ### Local Coordinates:
 Local coordinate system within which the drone orients itself:
 
+| direction | coordinate |
 | --- | --- |
 | east | +x |
 | north | +y |
@@ -20,6 +21,7 @@ Local coordinate system within which the drone orients itself:
 ### Camera Coordinates:
 coordinate system of the camera according to apriltags_ros
 
+| direction | coordinate |
 | --- | --- |
 | right | +x |
 | down | +y |
