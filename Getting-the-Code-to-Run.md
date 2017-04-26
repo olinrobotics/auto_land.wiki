@@ -3,7 +3,7 @@
 - pid (ros package: `sudo apt-get install ros-indigo-pid`)
 - cv_camera (ros package: `sudo apt-get install ros-indigo-cv-camera`)
 - apriltags_ros (ros package: clone from [github repository](https://github.com/RIVeR-Lab/apriltags_ros) )
-- mavros (ros package: `sudo apt-get install ros-indigo-mavros`)
+- mavros (ros package: `sudo apt-get install ros-indigo-mavros*`)
 
 ### Pixhawk Settings:
 
